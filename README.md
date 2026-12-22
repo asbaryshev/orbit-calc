@@ -15,3 +15,8 @@ M+ и M- меняют память на значение выражения, MR 
 ## История разработки
 Ветки arithmetic и science изменили одну строку README. При слиянии сохранены оба описания.
 Ветка interface добавила обработку ввода, память и окно приложения.
+
+## Тестирование
+Запустите `python3 -m unittest discover -v`. Для тестов интерфейса нужен графический сеанс с Tk.
+Для проверки покрытия установите coverage и выполните
+`python3 -m coverage run --source=calculator -m unittest discover`, затем `python3 -m coverage report`.
